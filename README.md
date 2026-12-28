@@ -1,4 +1,4 @@
-<img src="banner.svg" width="100%" alt="Moaz Ragab — Android developer, Kotlin, on-device AI">
+<img src="banner.jpg" width="100%" alt="Moaz Ragab — Android developer, Kotlin, on-device AI">
 
 <p align="center">
   <a href="https://moaz221.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-moaz221.github.io-312E81?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
