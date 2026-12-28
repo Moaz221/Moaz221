@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Moaz Ragab - Android developer, Kotlin, on-device AI">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0.35">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="48%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="300" fill="url(#g)"/>
+  <circle cx="1150" cy="40" r="150" fill="#ffffff" opacity="0.06"/>
+  <circle cx="1215" cy="255" r="95" fill="#ffffff" opacity="0.05"/>
+  <text x="72" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" letter-spacing="5" fill="#ffffff" opacity="0.85">ANDROID · KOTLIN · ON-DEVICE AI</text>
+  <text x="70" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="66" font-weight="700" fill="#ffffff">Moaz Ragab</text>
+  <text x="72" y="222" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#ffffff" opacity="0.95">I build Android apps end to end — Compose UI, Firebase, the model on the phone,</text>
+  <text x="72" y="252" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#ffffff" opacity="0.95">and the small backend behind it.</text>
+</svg>
